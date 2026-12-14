@@ -1,0 +1,11 @@
+bootstrap: localimage
+from: /apps/containers/PyTorch/PyTorch-2.9.1.sif
+
+%files
+    guardrails_token
+
+%post
+    pip install guardrails-ai
+    guardrails configure --token=$(cat guardrails_token) --disable-metrics --disable-remote-inferencing
+    guardrails hub install hub://tryolabs/restricttotopic
+    rm /root/.guardrailsrc

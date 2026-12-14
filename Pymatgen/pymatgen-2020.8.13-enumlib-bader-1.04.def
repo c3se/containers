@@ -1,0 +1,26 @@
+Bootstrap: docker
+From: continuumio/miniconda3
+
+%files
+bader.tar /opt
+
+%post
+apt-get update
+apt-get install -y gfortran tar make
+conda install --yes --channel conda-forge numpy scipy matplotlib pymatgen
+conda install --yes --channel matsci enumlib
+
+cd /opt && tar -xvf bader.tar && cd bader && make -f makefile.lnx_ifort
+
+
+#pip install pmg
+#pmg config --install enumlib
+#pmg config --install bader
+
+
+%help
+"A container image of pymatgen: https://pymatgen.org/installation.html#step-3-install-pymatgen"
+
+%runscript
+exec "$@"
+

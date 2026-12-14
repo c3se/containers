@@ -1,0 +1,4 @@
+bootstrap: docker
+from: nvcr.io/hpc/relion:2.1.b1
+
+

@@ -1,0 +1,12 @@
+Bootstrap: localimage
+From: test2.sif
+
+%post
+    dnf install -y python3-pip
+    pip install xtb
+
+%environment
+    PATH=$PATH:/opt/avogadro/usr/bin/
+
+%runscript
+    vglrun avogadro2

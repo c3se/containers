@@ -1,0 +1,4 @@
+bootstrap: docker
+from: nvcr.io/hpc/namd:2.13-multinode
+
+

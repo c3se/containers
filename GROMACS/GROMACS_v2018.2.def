@@ -1,0 +1,4 @@
+bootstrap: docker
+from: nvcr.io/hpc/gromacs:2018.2
+
+

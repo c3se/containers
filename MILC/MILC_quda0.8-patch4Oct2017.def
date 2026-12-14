@@ -1,0 +1,4 @@
+bootstrap: docker
+from: nvcr.io/hpc/milc:quda0.8-patch4Oct2017
+
+

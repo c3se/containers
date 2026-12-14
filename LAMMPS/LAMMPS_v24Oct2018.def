@@ -1,0 +1,4 @@
+bootstrap: docker
+from: nvcr.io/hpc/lammps:24Oct2018
+
+

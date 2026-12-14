@@ -1,0 +1,5 @@
+bootstrap: localimage
+from: open-webui_main.sif
+
+%post
+    pip install twisted
