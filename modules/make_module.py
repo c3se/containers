@@ -15,6 +15,7 @@ logger = logging.getLogger(__name__)
 
 parser = ArgumentParser(description="Create module files for already built containers.")
 parser.add_argument("paths", type=Path, nargs="+", help="Path(s) to existing .sif files")
+parser.add_argument("--only-cache", action="store_true")
 parser.add_argument("--force", "-f", action="store_true")
 parser.add_argument("--skip-on-error", action="store_true")
 parser.add_argument("--log-level", default="WARNING", choices=["NOTSET", "DEBUG", "INFO", "WARNING", "ERROR", "CRITICAL"])
@@ -203,15 +204,16 @@ def main():
     tree = Path("/apps/containers/modules/")
     logging.basicConfig(level=args.log_level)
 
-    for path in args.paths:
-        try:
-            create_module(path, tree=tree, force=args.force, dry_run=args.dry_run)
-        except RuntimeError as e:
-            logger.error(f"Failed to create module for {path}")
-            if args.skip_on_error:
-                logger.error(e)
-                continue
-            raise
+    if not args.only_cache:
+        for path in args.paths:
+            try:
+                create_module(path, tree=tree, force=args.force, dry_run=args.dry_run)
+            except RuntimeError as e:
+                logger.error(f"Failed to create module for {path}")
+                if args.skip_on_error:
+                    logger.error(e)
+                    continue
+                raise
 
     if not args.dry_run:
         update_spider_cache(tree=tree)
