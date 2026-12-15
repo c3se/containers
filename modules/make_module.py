@@ -34,6 +34,10 @@ def parse_metadata(sif: Path) -> dict[str, Any]:
 
     # If specific entry exists for filename use that
     specific_metadata = metadata.get(sif.name, {})
+    for key in list(metadata.keys()):
+        # Then remove all specific entries
+        if key.endswith(".sif"):
+            del metadata[key]
     metadata.update(specific_metadata)
 
     # Abort parsing early if create_module is False
