@@ -1,0 +1,6 @@
+Bootstrap: localimage
+From: base-rpmbuild-rocky99.sif
+
+%post
+    yum upgrade -y
+    yum install -y kmod bash tar git-core which bzip2 xz findutils gzip m4 perl-interpreter perl-Carp perl-devel perl-generators make diffutils gawk  gcc binutils redhat-rpm-config hmaccalc bison flex gcc-c++ net-tools hostname bc elfutils-devel dwarves python3-devel gcc-plugin-devel kernel-rpm-macros glibc-static rsync xmlto asciidoc python3-sphinx python3-sphinx_rtd_theme python3-pyyaml sparse zlib-devel binutils-devel newt-devel perl bison flex xz-devel audit-libs-devel python3-setuptools java-devel libbabeltrace-devel libtraceevent-devel elfutils-debuginfod-client-devel numactl-devel gettext ncurses-devel libcap-devel libcap-ng-devel python3-docutils libtraceevent-devel libtracefs-devel libbpf-devel bpftool clang pciutils-devel libnl3-devel openssl-devel clang llvm fuse-devel zlib-devel binutils-devel python3-docutils lld numactl-devel libcap-devel libcap-ng-devel rsync libmnl-devel rpm-build elfutils kabi-dw openssl system-sb-certs nss-tools pesign xmlto asciidoc clang llvm lld dracut binutils lvm2 systemd-boot-unsigned systemd-udev xfsprogs e2fsprogs dosfstools systemd-ukify tpm2-tools centos-sb-certs redhat-sb-certs system-sb-certs python3 

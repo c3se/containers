@@ -1,0 +1,77 @@
+Bootstrap: localimage
+From: base-rpmbuild-rocky99.sif
+
+%post
+    yum upgrade -y
+    yum install -y \
+        CUnit-devel \
+        boost-random \
+        checkpolicy \
+        cryptsetup-devel \
+        daxctl-devel \
+        expat-devel \
+        fmt-devel \
+        gcc-toolset-13-gcc-c++ \
+        gcc-toolset-13-libatomic-devel \
+        gcc-toolset-13-runtime \
+        git \
+        gperf \
+        gperftools-devel \
+        grpc-devel \
+        json-devel \
+        keyutils-libs-devel \
+        libaio-devel \
+        libarrow-devel \
+        libatomic \
+        libbabeltrace-devel \
+        libblkid-devel \
+        libcap-devel \
+        libcap-ng-devel \
+        libcurl-devel \
+        libevent-devel \
+        libibverbs-devel \
+        libicu-devel \
+        libnbd-devel \
+        libnl3-devel \
+        liboath-devel \
+        libpmem-devel \
+        libpmemobj-devel \
+        librabbitmq-devel \
+        librdkafka-devel \
+        librdmacm-devel \
+        libxml2-devel \
+        lmdb-devel \
+        lttng-ust-devel \
+        lua-devel \
+        lz4-devel \
+        nasm \
+        ncurses-devel \
+        ndctl-devel \
+        ninja-build \
+        nss-devel \
+        numactl-devel \
+        openldap-devel \
+        openssl-devel \
+        parquet-libs-devel \
+        perl \
+        procps \
+        python-rpm-macros \
+        python3-Cython \
+        python3-devel \
+        python3-prettytable \
+        python3-pyyaml \
+        python3-setuptools \
+        python3-sphinx \
+        qatlib-devel \
+        qatzip-devel \
+        re2-devel \
+        selinux-policy-devel \
+        snappy-devel \
+        sqlite-devel \
+        sudo \
+        thrift-devel \
+        utf8proc-devel \
+        valgrind-devel \
+        xfsprogs-devel \
+        xmlstarlet \
+        yaml-cpp-devel
