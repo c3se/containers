@@ -3,6 +3,9 @@ From: base-rpmbuild-rocky99.sif
 
 %post
     yum upgrade -y
+    dnf install -y 'dnf-command(config-manager)'
+    dnf config-manager --set-enabled crb
+    yum install -y epel-release
     yum install -y \
         CUnit-devel \
         boost-random \
