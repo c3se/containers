@@ -1,9 +1,0 @@
-Bootstrap: docker
-From: centos:8.3.2011
-
-%help
-    Minimal Centos image from dockerhub
-
-%post
-    # Make image writable with overlays
-    chmod a+rwX -fR /boot /bin /sbin /lib /lib32 /lib64 /usr /etc /var /opt || :

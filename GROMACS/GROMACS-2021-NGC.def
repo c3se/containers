@@ -1,6 +1,0 @@
-bootstrap: docker
-from: nvcr.io/hpc/gromacs:2021
-
-%post
-    # Make image writable with overlays
-    chmod a+rwX -fR /boot /bin /sbin /lib /lib32 /lib64 /usr /etc /var /opt || :

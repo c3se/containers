@@ -1,2 +1,0 @@
-bootstrap: docker-archive
-from: centos6-glic2.14-getopt.tar

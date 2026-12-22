@@ -1,2 +1,0 @@
-bootstrap: docker
-from: nvcr.io/hpc/gromacs:2022.3
